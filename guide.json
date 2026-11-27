@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Step 1",
+    "description": "Search for the app on the Play Store or App Store, download it, then install it. or click the link on the home page",
+    "icon": "fa-download",
+    "image": "step1.jpg"
+  },
+  {
+    "name": "Step 2",
+    "description": "Open the app and create a new wallet, or import your existing one.",
+    "icon": "fa-wallet",
+    "image": "step2.jpg"
+  },
+  {
+    "name": "Step 3",
+    "description": "On the app home screen, tap the gift icon at the top right corner (the arrow in the picture shows where). This opens the Rewards Hub.",
+    "icon": "fa-gift",
+    "image": "step3.jpg"
+  },
+  {
+    "name": "Step 4",
+    "description": "In the Rewards Hub, tap Referral center, the card that says Invite friends, earn high rebates. This opens the Referral Center page.",
+    "icon": "fa-users",
+    "image": "step4.jpg"
+  },
+  {
+    "name": "Step 5",
+    "description": "On the Referral Center page, tap Bound referral code, enter the Unilorin referral code REFERRAL_CODE_HERE, then confirm to finish your linkup.",
+    "icon": "fa-ticket",
+    "image": "step5.jpg"
+  }
+]
