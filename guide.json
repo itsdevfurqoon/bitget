@@ -1,7 +1,7 @@
 [
   {
     "name": "Step 1",
-    "description": "Search for the app on the Play Store or App Store, download it, then install it. or click the link on the home page",
+    "description": "Search for the app on the Play Store or App Store, download it, then install it.",
     "icon": "fa-download",
     "image": "step1.jpg"
   },
@@ -25,8 +25,17 @@
   },
   {
     "name": "Step 5",
-    "description": "On the Referral Center page, tap Bound referral code, enter the Unilorin referral code 'Mjawwal20', then confirm to finish your linkup.",
+    "description": "On the Referral Center page, tap Bound referral code, paste the Unilorin referral code below, then confirm to finish your linkup.",
     "icon": "fa-ticket",
+    "code": "Mjawwal20",
     "image": "step5.jpg"
+  },
+  {
+    "name": "Step 6",
+    "description": "Join our WhatsApp group to connect with other members, get help with your linkup, and stay updated on the event.",
+    "icon": "fa-brands fa-whatsapp",
+    "link": "https://chat.whatsapp.com/JLrKWQBT6KQEm0SIr1jUk5?s=cl&p=a&iam=2K",
+    "button": "Join the WhatsApp Group",
+    "image": ""
   }
 ]
